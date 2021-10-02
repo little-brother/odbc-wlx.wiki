@@ -5,10 +5,11 @@
 * Use >N or <N to find rows with more or less N
 
 # Performance cons
-Because of ODBC doesn't support `limit ... offset ...`-clause, the full table read into memory each time and therefore the plugin is not supposed to be used for large tables (1 million+ rows).
+Because of ODBC doesn't support `limit ... offset ...`-clause, the full table read into memory each time and therefore the plugin is not supposed to be used for large tables (1KK+ rows).
 
 # CSV
-If your csv-files have another delimiter e.g. `;` or `TAB`, you should provide `schema.ini` file to correct parsing. Also you can set encoding.<br>
+If your csv-files have another delimiter e.g. `;` or `TAB`, you should provide `schema.ini` file to correct parsing.<br>
+Also you can set encoding.<br>
 Below an example of this file with default `UTF8`-codepage.
 ```
 [default]
