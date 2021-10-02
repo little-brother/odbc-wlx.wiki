@@ -55,5 +55,5 @@ c:\mingw64\mingw32\bin\i686-w64-mingw32-gcc.exe -Wl,--kill-at -shared -static %d
 
 rem 64bit, mingw64
 pushd c:\mingw64\mingw64\bin
-c:\mingw64\mingw64\bin\x86_64-w64-mingw32-gcc.exe -shared -static %dir%/main.c %dir%/include/odbc3.c -o %dir%/odbc-wlx.wlx64 -m64 -s -Os -lgdi32 -lcomctl32 -lodbc32
+c:\mingw64\mingw64\bin\x86_64-w64-mingw32-gcc.exe -Wl,--kill-at -shared -static %dir%/main.c %dir%/include/odbc3.c -o %dir%/odbc-wlx.wlx64 -m64 -s -Os -lgdi32 -lcomctl32 -lodbc32
 ```
