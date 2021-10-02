@@ -24,6 +24,26 @@ CharacterSet=1200
 ...
 ```
 
+# Data Source Name files (*.dsn)
+To create dsn file use ODBC Data Source Administrator (`Win + R` > odbcad32).<br>
+The dsn file is a simple ini-file like below
+```
+[ODBC]
+DRIVER=Microsoft Access Driver (*.mdb, *.accdb)
+UID=admin
+UserCommitSync=Yes
+Threads=3
+SafeTransactions=0
+PageTimeout=5
+MaxScanRows=8
+MaxBufferSize=2048
+FIL=MS Access
+DriverId=281
+DefaultDir=D:\DBS
+DBQ=D:\DBS\Example.mdb
+```
+You can create these files to any RDBMS if you have appropriate ODBC driver e.g. [MySQL](https://dev.mysql.com/downloads/connector/odbc/), [PosgreSQL](https://odbc.postgresql.org/), [Mongo](https://github.com/mongodb/mongo-odbc-driver/releases) to view remote DBMS. 
+
 # How to build
 ```
 set "dir=%cd%"
