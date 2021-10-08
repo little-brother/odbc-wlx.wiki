@@ -12,7 +12,7 @@
 |Ctrl + Tab | Switch focus to the previous control |
 
 # Settings
-Check section `odbc-wlx` in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
+Check `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
 | Key | Default|
 |-----|--------|
 |font-size|16|
