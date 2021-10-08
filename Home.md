@@ -4,6 +4,22 @@
 * Use !ABC to find rows without "ABC"
 * Use >N or <N to find rows with more or less N
 
+# Hot keys
+| Key | Description |
+|-----|----------------|
+|Ctrl + Mouse wheel| Change font size |
+|Tab | Switch focus to the next control | 
+|Ctrl + Tab | Switch focus to the previous control |
+
+# Settings
+Check section `odbc-wlx` in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
+| Key | Default|
+|-----|--------|
+|font-size|16|
+|splitter-width|200|
+|max-row-count|0 (unlimited)|
+|max-column-width|300|
+
 # Performance cons
 Because of ODBC doesn't support `limit ... offset ...`-clause, the full table read into memory each time and therefore the plugin is not supposed to be used for large tables (1KK+ rows).
 
