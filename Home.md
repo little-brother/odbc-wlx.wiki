@@ -15,6 +15,7 @@
 Check `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
 | Key | Default|
 |-----|--------|
+|font|Arial|
 |font-size|16|
 |splitter-width|200|
 |max-row-count|0 (unlimited)|
