@@ -4,15 +4,29 @@
 * Use !ABC to find rows without "ABC"
 * Use >N or <N to find rows with more or less N
 
+# How to use 64-bit plugin with 32-bit Office
+1. Install  [Microsoft Access Database Engine 2016 x64](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
+```
+accessdatabaseengine_X64.exe /quiet
+```
+2. Run `regedit32`, go to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Office\16.0\Common\FilesPaths` and remove `mso.dll`
+3. Copy all files from `c:\Program Files\Common Files\microsoft shared\OFFICE16\1033\` into `C:\Windows\System32` or `c:\Program Files\totalcmd\`.
+4. Try to open `xlsx` files and try again on falling.
+
+Check a discussion about it [here](https://forum.wincmd.ru/viewtopic.php?p=134615#134615) (russian).
+
 # Hot keys
 | Key | Description |
 |-----|----------------|
 |Ctrl + Mouse wheel| Change font size |
 |Tab | Switch focus to the next control | 
 |Ctrl + Tab | Switch focus to the previous control |
+|F1|Open Wiki 
+|F11|Toggle full screen mode
 
 # Settings
-Check `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`
+Check `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
+If the plugin folder contains `odbc-wlx.ini` then settings will be read from it.
 | Key | Default|
 |-----|--------|
 |font|Arial|
@@ -20,26 +34,24 @@ Check `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.in
 |splitter-width|200|
 |max-row-count|0 (unlimited)|
 |max-column-width|300|
+|header-row|1|
+|filter-row|1|
+|filter-align|0 (-1 - left, 0 - center, 1 - right)|
+|dark-theme|0|
+|skip-comments|0|
+|text-color|RGB(0, 0, 0)|
+|back-color|RGB(255, 255, 255)|
+|filter-text-color|RGB(0, 0, 0)|
+|filter-back-color|RGB(240, 240, 240)|
+|splitter-color|as button (system)|
+|text-color-dark|RGB(220, 220, 220)|
+|back-color-dark|RGB(32, 32, 32)|
+|filter-text-color-dark|RGB(255, 255, 255)|
+|filter-back-color-dark|RGB(60, 60, 60)|
+|splitter-color-dark|as button (system)|
 
 # Performance cons
 Because of ODBC doesn't support `limit ... offset ...`-clause, the full table read into memory each time and therefore the plugin is not supposed to be used for large tables (1KK+ rows).
-
-# CSV
-If your csv-files have another delimiter e.g. `;` or `TAB`, you should provide `schema.ini` file to correct parsing.<br>
-Also you can set encoding.<br>
-Below an example of this file with default `UTF8`-codepage.
-```
-[default]
-Format=Delimited(;)
-CharacterSet=65001
-
-[utf16le.txt]
-ColNameHeader=True
-Format=CSVDelimited
-MaxScanRows=25
-CharacterSet=1200
-...
-```
 
 # Data Source Name files (*.dsn)
 To create dsn file use ODBC Data Source Administrator (`Win + R` > odbcad32).<br>
