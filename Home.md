@@ -51,6 +51,8 @@ If the plugin folder contains `odbc-wlx.ini` then settings will be read from it.
 |filter-back-color-dark|RGB(60, 60, 60)|
 |splitter-color-dark|as button (system)|
 
+> RGB color is a integer value. You can use [Get Color Picker](https://board.flatassembler.net/topic.php?t=19899) utility to get the integer by a color.
+
 # Performance cons
 Because of ODBC doesn't support `limit ... offset ...`-clause, the full table read into memory each time and therefore the plugin is not supposed to be used for large tables (1KK+ rows).
 
