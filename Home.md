@@ -10,8 +10,8 @@ The x64 plugin version requires x64 ODBC drivers. With Office x32 you need to in
 ```
 accessdatabaseengine_X64.exe /quiet
 ```
-2. Run `regedit32`, go to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Office\16.0\Common\FilesPaths` and remove `mso.dll`
-3. Copy all files from `c:\Program Files\Common Files\microsoft shared\OFFICE16\1033\` into `C:\Windows\System32` or `c:\Program Files\totalcmd\`.
+2. Run `regedit32`, go to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Office\16.0\Common\FilesPaths` and remove `mso.dll` (`16` if you have Office20**16**)
+3. Copy all files from `c:\Program Files\Common Files\microsoft shared\OFFICE16\1033\` into `C:\Windows\System32` or `%COMMANDER_PATH%`.
 4. Try to open `xlsx` files and try again on falling.
 
 Check a discussion about it [here](https://forum.wincmd.ru/viewtopic.php?p=134615#134615) (russian).
