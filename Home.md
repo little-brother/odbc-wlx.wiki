@@ -27,6 +27,9 @@ Check a discussion about it [here](https://forum.wincmd.ru/viewtopic.php?p=13461
 |Ctrl + C | Copy current value |
 |Shift + C | Copy selected row(s)|
 |Ctrl + Shift + C | Copy column|
+|Ctrl + Column click| Hide column|
+|Ctrl + Space|Restore all hidden columns|
+|Alt + Cell click|Extract an url from the cell and open it in a browser|
 
 # Settings
 Check `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
@@ -85,14 +88,14 @@ You can create these files to any RDBMS if you have appropriate ODBC driver e.g.
 
 # How to build
 ```
-set "dir=%cd%"
-echo %dir%
+del odbc-wlx.wlx
+del odbc-wlx.wlx64
 
 rem 32bit, mingw64
-pushd c:\mingw64\mingw32\bin
-c:\mingw64\mingw32\bin\i686-w64-mingw32-gcc.exe -Wl,--kill-at -shared -static %dir%/main.c -o %dir%/odbc-wlx.wlx -m32 -s -Os -lgdi32 -lcomctl32 -lodbc32
+set PATH=c:\mingw64\mingw32\bin;%PATH%
+gcc.exe -Wl,--kill-at -shared -static main.c -o odbc-wlx.wlx -m32 -s -Os -lgdi32 -lcomctl32 -lodbc32 -luxtheme
 
 rem 64bit, mingw64
-pushd c:\mingw64\mingw64\bin
-c:\mingw64\mingw64\bin\x86_64-w64-mingw32-gcc.exe -Wl,--kill-at -shared -static %dir%/main.c -o %dir%/odbc-wlx.wlx64 -m64 -s -Os -lgdi32 -lcomctl32 -lodbc32
+set PATH=c:\mingw64\mingw64\bin;%PATH%
+gcc.exe -Wl,--kill-at -shared -static main.c -o odbc-wlx.wlx64 -m64 -s -Os -lgdi32 -lcomctl32 -lodbc32 -luxtheme
 ```
