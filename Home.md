@@ -7,9 +7,11 @@
 # How to use 64-bit plugin with 32-bit Office
 The x64 plugin version requires x64 ODBC drivers. With Office x32 you need to install x64 drivers and overwrite NLS support files (`\1033`, `\1049` and the same). 
 1. Install  [Microsoft Access Database Engine 2016 x64](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
-```
-accessdatabaseengine_X64.exe /quiet
-```
+   ```
+   accessdatabaseengine_X64.exe /quiet
+   ```
+   
+   **The next steps are optional (if the plugin still doesn't work)**
 2. Run `regedit32`, go to `HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Office\16.0\Common\FilesPaths` and remove `mso.dll` (`16` if you have Office20**16**)
 3. Copy all files from `c:\Program Files\Common Files\microsoft shared\OFFICE16\1033\` into `C:\Windows\System32` or `%COMMANDER_PATH%`.
 4. Try to open `xlsx` files and try again on falling.
