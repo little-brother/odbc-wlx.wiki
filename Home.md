@@ -6,7 +6,7 @@
 
 # How to use 64-bit plugin with 32-bit Office
 The x64 plugin version requires x64 ODBC drivers. With Office x32 you need to install x64 drivers and overwrite NLS support files (`\1033`, `\1049` and the same). 
-1. Install  [Microsoft Access Database Engine 2016 x64](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
+1. Install [Microsoft Access Database Engine 2010 Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=13255) or [Microsoft Access Database Engine 2016 x64](https://www.microsoft.com/en-us/download/details.aspx?id=54920)
    ```
    accessdatabaseengine_X64.exe /quiet
    ```
