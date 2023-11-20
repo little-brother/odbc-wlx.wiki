@@ -32,6 +32,8 @@ Check a discussion about it [here](https://forum.wincmd.ru/viewtopic.php?p=13461
 |Ctrl + Column click| Hide column|
 |Ctrl + Space|Restore all hidden columns|
 |Alt + Cell click|Extract an url from the cell and open it in a browser|
+|Ctrl + 1, Ctrl + 2, ... | Sort by column number |
+|Ctrl + 0 | Sort by current column |
 
 # Settings
 Settings are stored in `odbc-wlx`-section in `c:\Users\%User%\AppData\Roaming\GHISLER\lsplugin.ini`.<br>
